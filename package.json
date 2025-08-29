@@ -1,0 +1,33 @@
+{
+  "name": "project-manager",
+  "version": "1.0.0",
+  "description": "A powerful CLI tool for managing and opening projects quickly",
+  "main": "src/index.js",
+  "bin": {
+    "pm": "./bin/pm.js",
+    "pmo": "./bin/pmo.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "project-manager",
+    "development-tools",
+    "productivity"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "inquirer": "^8.2.6",
+    "fs-extra": "^11.0.0",
+    "chalk": "^4.1.2",
+    "glob": "^10.3.0"
+  },
+  "preferGlobal": true
+}
